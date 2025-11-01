@@ -1,0 +1,6 @@
+{
+        "get":["runningInstances","status"],
+        "post":["createMySql","importFlyway"],
+        "put":[],
+        "delete":[]
+}

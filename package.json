@@ -2,16 +2,25 @@
   "name": "vdbm",
   "version": "1.0.0",
   "description": "Virtual Dabatase Mocker",
-  "main": "index.js",
+  "main": "src/main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node ./src/main.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "jest":{
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": ["/node_modules/"],
+    "moduleFileExtensions":["js","json"],
+    "testMatch": ["**/__tests__/**/*.js","**/?(*.)+(spec|test).js"],
+    "verbose": true
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Naares/vdbm.git"
+    "url": "https://github.com/Naares/vdbm.git"
   },
   "keywords": [
-    "mysql"
+    "mysql","mock","docker","virtual"
   ],
   "author": "Jan Kolář",
   "license": "ISC",
@@ -21,5 +30,8 @@
   "homepage": "https://github.com/Naares/vdbm#readme",
   "dependencies": {
     "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
   }
 }
